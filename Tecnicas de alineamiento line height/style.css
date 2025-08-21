@@ -1,0 +1,91 @@
+.wrapper {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-gap: 5px;
+  font-family: 'Lato', sans-serif;
+  width: 550px;
+}
+.container1 {
+  background: turquoise;
+  width: 180px;
+  height: 180px;
+  text-align: left;
+  line-height: 180px;
+}
+.element {
+  width: 60px;
+  height: 60px;
+  text-align: center;
+  padding-top: 10px;  
+  box-sizing: border-box;
+}
+
+.element1 {
+  display: inline-block;
+  line-height: 45px;
+  vertical-align: top;
+  background: papayawhip;
+}
+
+.element2 {
+  display: inline-block;
+  line-height: 20px;
+  vertical-align: middle;
+  background: papayawhip;
+}
+.element3 {
+  display: inline-block;
+  line-height: 20px;
+  vertical-align: bottom;
+  background: papayawhip;
+}
+.container2 {
+  background: turquoise;
+  width: 180px;
+  height: 180px;
+  text-align: center;
+  line-height: 180px;
+}
+.element4 {
+  display: inline-block;
+  line-height: 20px;
+  vertical-align: top;
+  background: pink;
+}
+.element5 {
+  display: inline-block;
+  line-height: 20px;
+  vertical-align: middle;
+  background: pink;
+}
+.element6 {
+  display: inline-block;
+  line-height: 20px;
+  vertical-align: bottom;
+  background: pink;
+}
+.container3 {
+  background: turquoise;
+  width: 180px;
+  height: 180px;
+  text-align: right;
+  line-height: 180px;
+}
+.element7 {
+  display: inline-block;
+  line-height: 20px;
+  vertical-align: top;
+  background: lightcyan;
+}
+.element8 {
+  display: inline-block;
+  line-height: 20px;
+  vertical-align: middle;
+  background: lightcyan;
+}
+.element9 {
+  display: inline-block;
+  line-height: 20px;
+  vertical-align: bottom;
+  background: lightcyan;
+}
