@@ -1,0 +1,14 @@
+
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(50px, 1fr));
+    background-color: aqua;
+}
+
+.element {
+    background: papayawhip;
+    width: 100%;
+    height: 50px;
+    border: 4px solid hotpink;
+}

@@ -1,0 +1,18 @@
+body {
+    font-family: sans-serif;
+    padding: 2rem;
+    background: #f3f3f3;
+}
+.grid {
+    display: grid;
+    grid-template-columns: fit-content(200px) 1fr;
+    gap: 1rem;
+    background: whitesmoke;
+    padding: 1rem;
+    border-radius: 8px;
+}
+.item {
+    background: #e0e7ff;
+    padding: 1rem;
+    border-radius: 6px;
+}

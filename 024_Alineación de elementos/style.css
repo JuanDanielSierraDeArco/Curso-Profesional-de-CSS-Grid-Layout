@@ -1,0 +1,16 @@
+.container {
+    background: papayawhip;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    width: 240px;
+    height: 240px;
+}
+
+.item:nth-child(1){
+    background: hotpink;
+    justify-self: stretch;
+    align-self: center;
+}
+.item:not(:nth-child(1)){
+    background: turquoise;
+}

@@ -1,0 +1,83 @@
+.wrapper {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 5px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    width: 550px;
+}
+.container {
+    background: turquoise;
+    height: 180px;
+    width: 180px;
+}
+
+.element1 {
+    height: 60px;
+    width: 60px;
+    text-align: center;
+    padding-top: 10px;
+    box-sizing: border-box;
+    background: papayawhip;
+}
+.element2 {
+    height: 60px;
+    width: 60px;
+    text-align: center;
+    padding-top: 10px;
+    box-sizing: border-box;
+    background: pink;
+}
+.element3 {
+    height: 60px;
+    width: 60px;
+    text-align: center;
+    padding-top: 10px;
+    box-sizing: border-box;
+    background: lightskyblue;
+}
+
+.container1 {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+.container2 {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+.container3 {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-end;
+}
+.container4 {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+.container5 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container6 {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+.container7 {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+}
+.container8 {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+.container9 {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+}

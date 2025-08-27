@@ -1,0 +1,109 @@
+:root {
+    --skin: #f6c09c;
+    --background: #ed4042;
+    --red: #ed2860;
+    --dark-red: #680524;
+    --black: #00243a;
+    --white: #fff;
+}
+
+body{
+    margin: 0;
+}
+.container{
+    display: flex;
+    width: 600px;
+    height: 600px;
+    justify-content: center;
+    align-items: center;
+    background: whitesmoke;
+}
+.head {
+     width: 250px;
+     height: 200px;
+     background-color: var(--black);
+     border-radius: 120px 120px 60px 60px;
+     position: relative;
+     z-index: 2;
+}
+.left-ear{
+    height: 150px;
+    width: 90px;
+    border-radius: 0px 100px 0px 0px;
+    background-color: var(--black);
+    position: absolute;
+    left: 178px;
+    top: 140px;
+    z-index: 1;
+}
+.right-ear{
+    height: 150px;
+    width: 90px;
+    border-radius: 100px 0px 0px 0px;
+    background-color: var(--black);
+    position: absolute;
+    left: 332px;
+    top: 140px;
+    z-index: 1;
+}
+.right-ear-puntos {
+    height: 100px;
+    width: 50px;
+    border-radius: 100px 0px 0px 0px;
+    background-color: rgba(224, 110, 16, 0.938);
+    position: absolute;
+    left: 360px;
+    top: 155px;
+    z-index: 2;
+}
+.left-ear-puntos {
+    height: 100px;
+    width: 50px;
+    border-radius: 0px 100px 0px 0px;
+    background-color: rgba(224, 110, 16, 0.938);
+    position: absolute;
+    left: 190px;
+    top: 155px;
+    z-index: 2;
+}
+.body {
+    width: 240px;
+    height: 180px;
+    background-color: var(--black);
+    border: 0px 0px 10px 10px solid white;
+    border-radius: 80px 60px 60px 80px;
+    position: absolute;
+    left: 160px;
+    top: 400px;
+    z-index: 2;
+}
+.left-eye {
+    width: 80px;
+    height: 80px;
+    background-color: rgba(224, 110, 16, 0.938);
+    border-radius: 50%;
+    position: relative;
+    top: 60px;
+    left: 20px;
+    z-index: 3;
+}
+.right-eye {
+    width: 80px;
+    height: 80px;
+    background-color: rgba(224, 110, 16, 0.938);
+    border-radius: 50%;
+    position: relative;
+    top: -20px;
+    left: 140px;
+    z-index: 2;
+}
+.left-eye-pun {
+    width: 40px;
+    height: 60px;
+    background-color: black;
+    border-radius: 50%;
+    position: relative;
+    top: 10px;
+    left: 140px;
+    z-index: 1;
+}
